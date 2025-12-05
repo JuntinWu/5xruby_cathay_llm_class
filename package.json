@@ -1,0 +1,25 @@
+{
+  "name": "01",
+  "version": "1.0.0",
+  "main": "gg.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "@inquirer/prompts": "^7.10.1",
+    "@mozilla/readability": "^0.6.0",
+    "@qdrant/js-client-rest": "^1.16.2",
+    "dotenv": "^17.2.3",
+    "inquirer": "^12.11.1",
+    "jsdom": "^22.1.0",
+    "openai": "^6.9.1",
+    "ora": "^9.0.0",
+    "pdfjs-dist": "^5.1.91"
+  }
+}
